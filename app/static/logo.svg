@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 2000 2000" fill="#2a7fff">
+  <!-- The Device Info X logo: Material Symbols "info_i", with the "x" of "superscript" as its dot -->
+  <g transform="translate(200 200) scale(1.66667)">
+    <path d="M416.6,119.4h24.8L480,180.1L518.6,119.4h24.8L494.2,196.2L547.3,279.6h-24.5L480,212.6L437.2,279.6h-24.5L465.8,196.2Z"/>
+    <path d="M420,840v-480h120v480Z"/>
+  </g>
+  <!-- Material Symbols "storage" -->
+  <path fill-rule="evenodd" d="M1460.2,1480.6h375.7v78.4h-375.7ZM1492,1501.2v37h37v-37ZM1460.2,1608.8h375.7v78.4h-375.7ZM1492,1629.4v37h37v-37ZM1460.2,1737.1h375.7v78.4h-375.7ZM1492,1757.7v37h37v-37Z"/>
+</svg>
